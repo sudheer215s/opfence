@@ -71,13 +71,19 @@ brew tap sudheer215s/opfence https://github.com/sudheer215s/opfence
 brew install --HEAD opfence    # builds master; after the first release, brew install opfence
 ```
 
-Release builds for macOS, Linux and Windows are attached to each [GitHub release](https://github.com/sudheer215s/opfence/releases), with a `checksums.txt` and signed build provenance (`gh attestation verify opfence_*.tar.gz --repo sudheer215s/opfence`).
+With Go:
+
+```sh
+go install github.com/sudheer215s/opfence/cmd/opfence@latest
+```
+
+There is no release yet. Once there is, builds for macOS, Linux and Windows will be on the [releases page](https://github.com/sudheer215s/opfence/releases), with a `checksums.txt` and signed build provenance (`gh attestation verify opfence_*.tar.gz --repo sudheer215s/opfence`), and the same binaries on PyPI and npm. The Windows build is experimental: CI does not test it.
+
+Install Opfence outside your projects, where an agent cannot replace it. `opfence setup` records the binary's path in your agent's settings, so it refuses a copy inside the current project or in a temporary folder or cache, such as one run by `npx` or `uvx`.
 
 ## Build from source
 
 ```sh
-go install github.com/sudheer215s/opfence/cmd/opfence@latest
-# or, from a checkout
 make build && ./bin/opfence version
 ```
 

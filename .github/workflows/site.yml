@@ -1,13 +1,13 @@
 name: site
 
 # Builds the documentation site (tools/sitegen) on every change that can
-# alter it, and publishes it to GitHub Pages from main. Publishing needs
+# alter it, and publishes it to GitHub Pages from master. Publishing needs
 # Settings > Pages > Source set to "GitHub Actions"; until then the build
 # still runs and checks every link, and the deploy job is skipped.
 
 on:
   push:
-    branches: [main]
+    branches: [master]
     paths:
       - "docs/**"
       - "catalog/**"
@@ -59,7 +59,7 @@ jobs:
         run: make site
       - name: is Pages set to deploy from Actions?
         id: pages
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

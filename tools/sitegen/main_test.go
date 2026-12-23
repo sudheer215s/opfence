@@ -119,7 +119,7 @@ func TestRenderMarkdownLinks(t *testing.T) {
 	for _, want := range []string{
 		`href="architecture.html#4-catalog"`,
 		`href="../index.html"`,
-		`href="` + repoURL + `/blob/main/internal/engine/engine.go"`,
+		`href="` + repoURL + `/blob/master/internal/engine/engine.go"`,
 		`href="https://example.com"`,
 		`href="#x"`,
 		`<a id="ok-anchor"></a>`,

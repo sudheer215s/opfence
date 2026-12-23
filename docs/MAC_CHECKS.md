@@ -133,7 +133,7 @@ Opfence now reads what agents send over WebSockets. These checks need real accou
 ## 8. Publish the documentation site
 
 - [ ] On GitHub, open the repository's **Settings → Pages** and set **Source** to **GitHub Actions**.
-- [ ] Open **Actions → site → Run workflow** on `main`. When it finishes, the site is at <https://sudheer215s.github.io/opfence/>.
+- [ ] Open **Actions → site → Run workflow** on `master`. When it finishes, the site is at <https://sudheer215s.github.io/opfence/>.
 - [ ] Check the home page, the catalog search (try `volumeDelete`) and the architecture page's diagrams, in Safari and on your phone.
 
 ## 9. Clean up

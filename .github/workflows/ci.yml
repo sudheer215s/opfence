@@ -2,7 +2,7 @@ name: ci
 
 on:
   push:
-    branches: [main]
+    branches: [master]
   pull_request:
 
 permissions:
@@ -42,6 +42,8 @@ jobs:
         run: make lint
       - name: govulncheck
         run: go run golang.org/x/vuln/cmd/govulncheck@latest ./...
+      - name: packaging script
+        run: python3 -I tools/packaging/build_packages_test.py
 
   fuzz:
     runs-on: ubuntu-latest

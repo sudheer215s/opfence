@@ -18,7 +18,7 @@ flowchart LR
 
 A stage is done only when: `go build ./...`, `go vet ./...` and `go test -race ./...` pass; new code has tests; ARCHITECTURE.md matches what was built; and the stage's exit criteria below are met.
 
-Work lands on the branch `claude/opfence-build-u92kub` with one pull request into `main`; each stage is one or more commits on it.
+Work lands on a branch per change, with one pull request into `master`; each stage is one or more commits on it.
 
 ## Review of PLAN.md (16 Oct 2026)
 
@@ -115,6 +115,7 @@ flowchart LR
 | 29 | GitLab | gitlab.com's REST API from GitLab's published OpenAPI description, git over HTTPS with nested groups, the OAuth token endpoint, and GitLab's own MCP server on the same host | Every REST operation that is not a GET has a rule with a fixture, and the GETs that return secrets are credential; the source check passes; a `.json` suffix cannot dodge a rule; real `glab` commands are decided through `opfence run` | done (29a, 29b) |
 | 31 | Kubernetes | The Kubernetes API (every built-in resource, from Kubernetes' published OpenAPI description) for the managed control planes and clusters in the user's kubeconfig; the Kubernetes MCP servers' tools decided by the same rules; kubectl working through `opfence run` | Every operation that is not a GET has a rule with a fixture, and reads of Secrets are credential; the source check passes; a privileged pod, a LoadBalancer Service, scaling to zero and deleting a namespace get their classes from the request body; real kubectl commands are decided through `opfence run` | done (31a to 31c) |
 | 32 | Agent setup and packaging | MCP tool calls of Cursor's and Gemini CLI's local servers decided by their hooks; `opfence setup` adds Opfence's hook to Claude Code's, Cursor's or Gemini CLI's settings in one command; a Homebrew formula; the catalog generators in the repository | Each hook's decisions tested over the embedded catalog; real Gemini CLI asks, denies and allows through the hook in and out of `opfence run`; setup keeps every other setting and undoes cleanly; `brew install` builds a working binary; each generator reproduces its provider's files | done (32a, 32b) |
+| 33 | Release preparation | What a first release needs from the repository: a module path `go install` can reach, workflows and links that name `master`, packages for PyPI and npm, and `opfence setup` refusing a binary that may disappear | `go install` works from the public path; the site deploys from `master`; packages built from release archives install and run; setup refuses npx, uvx, temporary and in-project binaries | in progress |
 
 v1.0 also needs an external security review of the proxy and approver (PLAN.md phase 5), which the owner arranges, and the catalog split into its own repository, which needs the owner's GitHub account. What only a Mac, signed-in agents and a phone can check (the macOS sandbox and keychain, desktop dialogs, Cursor and Gemini CLI, phone approvals through ntfy.sh, publishing the site) is listed in [MAC_CHECKS.md](MAC_CHECKS.md).
 
@@ -626,3 +627,11 @@ Two independent security reviews (proxy and injection; launcher and approvals) f
   - The second ask when kubectl falls back from WebSocket to SPDY.
   - A cluster's own `proxy-url` upstream.
   - Pod Security Admission labels on namespaces.
+
+**Stage 33 · Release preparation (in progress, 23 Dec 2026).** No tag or package yet. The catalog is unchanged.
+- **Module path:** `github.com/sudheer215s/opfence`. The old path names a private repository, so `go install` failed for everyone else.
+- **Default branch:** `ci`, `kubeproto` and `site` run on `master`, and the site's source links point there. They named `main`, so nothing ran after a merge and the site could not deploy.
+- **`opfence setup`** refuses to record a binary in a package runner's cache, a temporary or cache folder, or the current project (ARCHITECTURE §8.9). `--hook-command` overrides it.
+- **Found on the way:** Gemini CLI's docs say a hook exiting with a code other than 0 or 2 lets the call proceed. Its hook runner (0.36.0 and 0.74.1, run on macOS) blocks when the hook's program is missing, because the shell's message with exit code 127 is read as a deny. It does let a call through when the hook times out or exits 1.
+- **`opfence version`** reports the module's version after `go install`, instead of `dev`.
+- **Packaging:** `tools/packaging/build_packages.py` turns a release's archives into wheels and npm packages, and `publish.yml` uploads them once a human publishes the draft release. The workflow has not run: it needs accounts and trusted publishers on both registries.

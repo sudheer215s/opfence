@@ -98,7 +98,7 @@ func (lr *linkRewriter) rewrite(dest string) string {
 	if strings.HasPrefix(target, "../") {
 		return dest
 	}
-	return repoURL + "/blob/main/" + target + frag
+	return repoURL + "/blob/master/" + target + frag
 }
 
 // relative returns the shortest link from page from to page to, both site

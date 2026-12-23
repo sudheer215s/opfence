@@ -6,7 +6,7 @@ name: kubeproto
 
 on:
   push:
-    branches: [main]
+    branches: [master]
     paths:
       - "internal/decode/kubeproto*"
       - "tools/kubeprotogen/**"
