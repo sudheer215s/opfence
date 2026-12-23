@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/rakeshnitb23/opfence/internal/classes"
+	"github.com/sudheer215s/opfence/internal/classes"
 )
 
 // CodexInput is the part of Codex's PreToolUse and PermissionRequest hook

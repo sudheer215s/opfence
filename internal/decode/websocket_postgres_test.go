@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/rakeshnitb23/opfence/internal/request"
+	"github.com/sudheer215s/opfence/internal/request"
 )
 
 func pgMsg(t byte, body []byte) []byte {

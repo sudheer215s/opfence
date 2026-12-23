@@ -14,7 +14,7 @@ import (
 	"github.com/vektah/gqlparser/v2/parser"
 	"go.yaml.in/yaml/v3"
 
-	"github.com/rakeshnitb23/opfence/internal/catalog"
+	"github.com/sudheer215s/opfence/internal/catalog"
 )
 
 // Extract lists the operations a schema defines. hosts are the provider's

@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/rakeshnitb23/opfence/internal/classes"
+	"github.com/sudheer215s/opfence/internal/classes"
 )
 
 func TestClassifyRedis(t *testing.T) {

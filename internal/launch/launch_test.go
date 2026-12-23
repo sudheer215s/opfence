@@ -9,8 +9,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/rakeshnitb23/opfence/internal/catalog"
-	"github.com/rakeshnitb23/opfence/internal/secrets"
+	"github.com/sudheer215s/opfence/internal/catalog"
+	"github.com/sudheer215s/opfence/internal/secrets"
 )
 
 var update = flag.Bool("update", false, "rewrite golden files")

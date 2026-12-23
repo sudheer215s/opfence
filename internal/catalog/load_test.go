@@ -6,7 +6,7 @@ import (
 	"testing"
 	"testing/fstest"
 
-	"github.com/rakeshnitb23/opfence/internal/classes"
+	"github.com/sudheer215s/opfence/internal/classes"
 )
 
 const goodProvider = `provider: acme

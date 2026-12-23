@@ -8,8 +8,8 @@ import (
 	"sync"
 	"testing"
 
-	catalogdata "github.com/rakeshnitb23/opfence/catalog"
-	"github.com/rakeshnitb23/opfence/internal/classes"
+	catalogdata "github.com/sudheer215s/opfence/catalog"
+	"github.com/sudheer215s/opfence/internal/classes"
 )
 
 // A lazy load gives every provider the same metadata and, once loaded, the

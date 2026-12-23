@@ -6,7 +6,7 @@ import (
 
 	sqlite "github.com/rqlite/sql"
 
-	"github.com/rakeshnitb23/opfence/internal/classes"
+	"github.com/sudheer215s/opfence/internal/classes"
 )
 
 // ClassifySQLite classifies SQLite SQL text, as Cloudflare D1 and libSQL

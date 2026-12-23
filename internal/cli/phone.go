@@ -14,8 +14,8 @@ import (
 	"github.com/spf13/cobra"
 	"rsc.io/qr"
 
-	"github.com/rakeshnitb23/opfence/internal/approve"
-	"github.com/rakeshnitb23/opfence/internal/secrets"
+	"github.com/sudheer215s/opfence/internal/approve"
+	"github.com/sudheer215s/opfence/internal/secrets"
 )
 
 func newPhoneCmd() *cobra.Command {

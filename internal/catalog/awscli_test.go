@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/rakeshnitb23/opfence/internal/decode"
+	"github.com/sudheer215s/opfence/internal/decode"
 )
 
 // Every catalog/aws rule can be reached by an AWS CLI command (through the

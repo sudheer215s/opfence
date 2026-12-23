@@ -11,10 +11,10 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/rakeshnitb23/opfence/internal/jsonedit"
-	"github.com/rakeshnitb23/opfence/internal/launch"
-	"github.com/rakeshnitb23/opfence/internal/policy"
-	"github.com/rakeshnitb23/opfence/internal/setup"
+	"github.com/sudheer215s/opfence/internal/jsonedit"
+	"github.com/sudheer215s/opfence/internal/launch"
+	"github.com/sudheer215s/opfence/internal/policy"
+	"github.com/sudheer215s/opfence/internal/setup"
 )
 
 func newSetupCmd(g *globalOptions) *cobra.Command {

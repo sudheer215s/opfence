@@ -7,8 +7,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/rakeshnitb23/opfence/internal/classes"
-	"github.com/rakeshnitb23/opfence/internal/decode"
+	"github.com/sudheer215s/opfence/internal/classes"
+	"github.com/sudheer215s/opfence/internal/decode"
 )
 
 // ProviderForHost returns the provider that owns host (lower case, no

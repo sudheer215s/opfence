@@ -7,7 +7,7 @@ import (
 	"runtime/debug"
 )
 
-// Set at release time with -ldflags "-X github.com/rakeshnitb23/opfence/internal/version.Version=v0.1.0".
+// Set at release time with -ldflags "-X github.com/sudheer215s/opfence/internal/version.Version=v0.1.0".
 var (
 	Version = "dev"
 	Commit  = ""

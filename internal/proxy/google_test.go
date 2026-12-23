@@ -10,7 +10,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/rakeshnitb23/opfence/internal/secrets"
+	"github.com/sudheer215s/opfence/internal/secrets"
 )
 
 // The agent holds only placeholders for Google (stage 27d): its refresh

@@ -6,10 +6,10 @@ import (
 	"testing"
 	"testing/fstest"
 
-	"github.com/rakeshnitb23/opfence/internal/catalog"
-	"github.com/rakeshnitb23/opfence/internal/classes"
-	"github.com/rakeshnitb23/opfence/internal/policy"
-	"github.com/rakeshnitb23/opfence/internal/request"
+	"github.com/sudheer215s/opfence/internal/catalog"
+	"github.com/sudheer215s/opfence/internal/classes"
+	"github.com/sudheer215s/opfence/internal/policy"
+	"github.com/sudheer215s/opfence/internal/request"
 )
 
 var testFS = fstest.MapFS{

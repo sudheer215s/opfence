@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/rakeshnitb23/opfence/internal/catalog"
+	"github.com/sudheer215s/opfence/internal/catalog"
 )
 
 func TestPlaceholderShape(t *testing.T) {

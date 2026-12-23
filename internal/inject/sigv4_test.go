@@ -15,9 +15,9 @@ import (
 	"github.com/aws/aws-sdk-go-v2/aws"
 	v4 "github.com/aws/aws-sdk-go-v2/aws/signer/v4"
 
-	"github.com/rakeshnitb23/opfence/internal/catalog"
-	"github.com/rakeshnitb23/opfence/internal/inject/sigv4test"
-	"github.com/rakeshnitb23/opfence/internal/secrets"
+	"github.com/sudheer215s/opfence/internal/catalog"
+	"github.com/sudheer215s/opfence/internal/inject/sigv4test"
+	"github.com/sudheer215s/opfence/internal/secrets"
 )
 
 var awsProv = &catalog.Provider{ID: "aws", SigV4: true}

@@ -18,7 +18,7 @@ import (
 
 	"go.yaml.in/yaml/v3"
 
-	"github.com/rakeshnitb23/opfence/internal/ca"
+	"github.com/sudheer215s/opfence/internal/ca"
 )
 
 func writeClientCert(t *testing.T, dir string) (certPath, keyPath string) {

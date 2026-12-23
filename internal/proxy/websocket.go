@@ -15,13 +15,13 @@ import (
 	"strings"
 	"time"
 
-	"github.com/rakeshnitb23/opfence/internal/audit"
-	"github.com/rakeshnitb23/opfence/internal/catalog"
-	"github.com/rakeshnitb23/opfence/internal/decode"
-	"github.com/rakeshnitb23/opfence/internal/engine"
-	"github.com/rakeshnitb23/opfence/internal/inject"
-	"github.com/rakeshnitb23/opfence/internal/request"
-	"github.com/rakeshnitb23/opfence/internal/websocket"
+	"github.com/sudheer215s/opfence/internal/audit"
+	"github.com/sudheer215s/opfence/internal/catalog"
+	"github.com/sudheer215s/opfence/internal/decode"
+	"github.com/sudheer215s/opfence/internal/engine"
+	"github.com/sudheer215s/opfence/internal/inject"
+	"github.com/sudheer215s/opfence/internal/request"
+	"github.com/sudheer215s/opfence/internal/websocket"
 )
 
 // maxWSMessage bounds one data message on a relayed socket. Larger ones

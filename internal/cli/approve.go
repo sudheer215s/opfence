@@ -14,8 +14,8 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/rakeshnitb23/opfence/internal/approve"
-	"github.com/rakeshnitb23/opfence/internal/audit"
+	"github.com/sudheer215s/opfence/internal/approve"
+	"github.com/sudheer215s/opfence/internal/audit"
 )
 
 // controlSockets returns the control sockets to talk to: the one given, or

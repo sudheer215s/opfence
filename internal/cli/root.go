@@ -8,7 +8,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/rakeshnitb23/opfence/internal/version"
+	"github.com/sudheer215s/opfence/internal/version"
 )
 
 // Exit codes. Commands that check something (test, validate) use exitFail

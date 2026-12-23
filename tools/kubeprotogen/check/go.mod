@@ -1,9 +1,9 @@
-module github.com/rakeshnitb23/opfence/tools/kubeprotogen/check
+module github.com/sudheer215s/opfence/tools/kubeprotogen/check
 
 go 1.26.9
 
 require (
-	github.com/rakeshnitb23/opfence v0.0.0
+	github.com/sudheer215s/opfence v0.0.0
 	k8s.io/api v0.37.2
 	k8s.io/apiextensions-apiserver v0.37.2
 	k8s.io/apimachinery v0.37.2
@@ -47,4 +47,4 @@ require (
 	vitess.io/vitess v0.24.5 // indirect
 )
 
-replace github.com/rakeshnitb23/opfence => ../../..
+replace github.com/sudheer215s/opfence => ../../..

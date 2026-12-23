@@ -18,11 +18,11 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/rakeshnitb23/opfence/internal/audit"
-	"github.com/rakeshnitb23/opfence/internal/hook"
-	"github.com/rakeshnitb23/opfence/internal/launch"
-	"github.com/rakeshnitb23/opfence/internal/policy"
-	"github.com/rakeshnitb23/opfence/internal/setup"
+	"github.com/sudheer215s/opfence/internal/audit"
+	"github.com/sudheer215s/opfence/internal/hook"
+	"github.com/sudheer215s/opfence/internal/launch"
+	"github.com/sudheer215s/opfence/internal/policy"
+	"github.com/sudheer215s/opfence/internal/setup"
 )
 
 // exitCodeError makes Main exit with a child's exit code, silently.

@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/rakeshnitb23/opfence/internal/classes"
+	"github.com/sudheer215s/opfence/internal/classes"
 )
 
 // CursorInput is the part of Cursor's beforeMCPExecution hook input Opfence

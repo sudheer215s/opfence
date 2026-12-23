@@ -8,10 +8,10 @@ import (
 
 	"go.yaml.in/yaml/v3"
 
-	"github.com/rakeshnitb23/opfence/internal/catalog"
-	"github.com/rakeshnitb23/opfence/internal/classes"
-	"github.com/rakeshnitb23/opfence/internal/decode"
-	"github.com/rakeshnitb23/opfence/internal/policy"
+	"github.com/sudheer215s/opfence/internal/catalog"
+	"github.com/sudheer215s/opfence/internal/classes"
+	"github.com/sudheer215s/opfence/internal/decode"
+	"github.com/sudheer215s/opfence/internal/policy"
 )
 
 // OpenShellSchemaChecked is when the OpenShell policy schema reference

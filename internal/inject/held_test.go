@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/rakeshnitb23/opfence/internal/catalog"
+	"github.com/sudheer215s/opfence/internal/catalog"
 )
 
 const envPath = "spec.template.spec.containers.env.value"

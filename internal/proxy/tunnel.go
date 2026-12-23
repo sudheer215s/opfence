@@ -15,7 +15,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/rakeshnitb23/opfence/internal/audit"
+	"github.com/sudheer215s/opfence/internal/audit"
 )
 
 const (

@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/rakeshnitb23/opfence/internal/ca"
+	"github.com/sudheer215s/opfence/internal/ca"
 )
 
 // fakeRunner records commands and carries out install and rm on real files,

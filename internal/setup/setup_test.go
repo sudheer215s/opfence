@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/rakeshnitb23/opfence/internal/jsonedit"
+	"github.com/sudheer215s/opfence/internal/jsonedit"
 )
 
 const cmdA = "/usr/local/bin/opfence --user-config /home/u/.config/opfence/config.yaml hook "

@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/rakeshnitb23/opfence/internal/secrets"
+	"github.com/sudheer215s/opfence/internal/secrets"
 )
 
 func memoryStore(t *testing.T) *secrets.Memory {

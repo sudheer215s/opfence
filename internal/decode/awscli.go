@@ -15,8 +15,8 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/rakeshnitb23/opfence/internal/classes"
-	"github.com/rakeshnitb23/opfence/internal/request"
+	"github.com/sudheer215s/opfence/internal/classes"
+	"github.com/sudheer215s/opfence/internal/request"
 )
 
 // awscliData is awscli's command table, written by tools/awscligen from the

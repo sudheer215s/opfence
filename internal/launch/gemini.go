@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/rakeshnitb23/opfence/internal/jsonedit"
+	"github.com/sudheer215s/opfence/internal/jsonedit"
 )
 
 // GeminiHookName is the name of Opfence's Gemini CLI hook. Gemini disables

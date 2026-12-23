@@ -8,9 +8,9 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/rakeshnitb23/opfence/internal/decode"
-	"github.com/rakeshnitb23/opfence/internal/secrets"
-	"github.com/rakeshnitb23/opfence/internal/websocket"
+	"github.com/sudheer215s/opfence/internal/decode"
+	"github.com/sudheer215s/opfence/internal/secrets"
+	"github.com/sudheer215s/opfence/internal/websocket"
 )
 
 // echoAPI accepts any upgrade, records the upgrade's URL and headers and

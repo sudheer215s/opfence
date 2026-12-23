@@ -20,7 +20,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/rakeshnitb23/opfence/internal/ca"
+	"github.com/sudheer215s/opfence/internal/ca"
 )
 
 // TestHelperKubeChild is kubectl's part in TestRunWeakKube: it reads the

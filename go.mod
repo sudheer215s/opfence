@@ -1,4 +1,4 @@
-module github.com/rakeshnitb23/opfence
+module github.com/sudheer215s/opfence
 
 go 1.26.9
 

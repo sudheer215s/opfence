@@ -14,9 +14,9 @@ import (
 	"github.com/santhosh-tekuri/jsonschema/v6"
 	"go.yaml.in/yaml/v3"
 
-	catalogdata "github.com/rakeshnitb23/opfence/catalog"
-	"github.com/rakeshnitb23/opfence/internal/decode"
-	schemafs "github.com/rakeshnitb23/opfence/schema"
+	catalogdata "github.com/sudheer215s/opfence/catalog"
+	"github.com/sudheer215s/opfence/internal/decode"
+	schemafs "github.com/sudheer215s/opfence/schema"
 )
 
 func compileSchemas(t *testing.T) (provider, rules *jsonschema.Schema) {
@@ -31,15 +31,15 @@ func compileSchemas(t *testing.T) (provider, rules *jsonschema.Schema) {
 		if err != nil {
 			t.Fatalf("%s: %v", name, err)
 		}
-		if err := c.AddResource("https://github.com/rakeshnitb23/opfence/schema/"+name, doc); err != nil {
+		if err := c.AddResource("https://github.com/sudheer215s/opfence/schema/"+name, doc); err != nil {
 			t.Fatal(err)
 		}
 	}
 	var err error
-	if provider, err = c.Compile("https://github.com/rakeshnitb23/opfence/schema/provider.schema.json"); err != nil {
+	if provider, err = c.Compile("https://github.com/sudheer215s/opfence/schema/provider.schema.json"); err != nil {
 		t.Fatal(err)
 	}
-	if rules, err = c.Compile("https://github.com/rakeshnitb23/opfence/schema/rules.schema.json"); err != nil {
+	if rules, err = c.Compile("https://github.com/sudheer215s/opfence/schema/rules.schema.json"); err != nil {
 		t.Fatal(err)
 	}
 	return provider, rules

@@ -8,7 +8,7 @@ import (
 
 	"vitess.io/vitess/go/vt/sqlparser"
 
-	"github.com/rakeshnitb23/opfence/internal/classes"
+	"github.com/sudheer215s/opfence/internal/classes"
 )
 
 // ClassifyMySQL classifies MySQL SQL text, as PlanetScale's Vitess databases

@@ -21,13 +21,13 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/rakeshnitb23/opfence/internal/approve"
-	"github.com/rakeshnitb23/opfence/internal/audit"
-	"github.com/rakeshnitb23/opfence/internal/launch"
-	"github.com/rakeshnitb23/opfence/internal/policy"
-	"github.com/rakeshnitb23/opfence/internal/proxy"
-	"github.com/rakeshnitb23/opfence/internal/secrets"
-	"github.com/rakeshnitb23/opfence/internal/trust"
+	"github.com/sudheer215s/opfence/internal/approve"
+	"github.com/sudheer215s/opfence/internal/audit"
+	"github.com/sudheer215s/opfence/internal/launch"
+	"github.com/sudheer215s/opfence/internal/policy"
+	"github.com/sudheer215s/opfence/internal/proxy"
+	"github.com/sudheer215s/opfence/internal/secrets"
+	"github.com/sudheer215s/opfence/internal/trust"
 )
 
 // check is one line of opfence doctor's report.

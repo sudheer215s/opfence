@@ -10,7 +10,7 @@ import (
 	sqlite "github.com/rqlite/sql"
 	"vitess.io/vitess/go/vt/sqlparser"
 
-	"github.com/rakeshnitb23/opfence/internal/classes"
+	"github.com/sudheer215s/opfence/internal/classes"
 )
 
 // SummarizeSQL describes what SQL does, one short phrase per statement, for

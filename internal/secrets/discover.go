@@ -13,8 +13,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/rakeshnitb23/opfence/internal/catalog"
-	"github.com/rakeshnitb23/opfence/internal/request"
+	"github.com/sudheer215s/opfence/internal/catalog"
+	"github.com/sudheer215s/opfence/internal/request"
 )
 
 // Finding is one credential opfence init found in a file.

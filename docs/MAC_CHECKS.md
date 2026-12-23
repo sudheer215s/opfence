@@ -9,7 +9,7 @@ Write down what each step prints next to its checkbox, especially anything marke
 - [ ] **Go and Opfence.** Go 1.26.9 or newer (`brew install go`), then:
 
   ```sh
-  go install github.com/rakeshnitb23/opfence/cmd/opfence@latest
+  go install github.com/sudheer215s/opfence/cmd/opfence@latest
   opfence version
   ```
 
@@ -133,7 +133,7 @@ Opfence now reads what agents send over WebSockets. These checks need real accou
 ## 8. Publish the documentation site
 
 - [ ] On GitHub, open the repository's **Settings → Pages** and set **Source** to **GitHub Actions**.
-- [ ] Open **Actions → site → Run workflow** on `main`. When it finishes, the site is at <https://rakeshnitb23.github.io/opfence/>.
+- [ ] Open **Actions → site → Run workflow** on `main`. When it finishes, the site is at <https://sudheer215s.github.io/opfence/>.
 - [ ] Check the home page, the catalog search (try `volumeDelete`) and the architecture page's diagrams, in Safari and on your phone.
 
 ## 9. Clean up

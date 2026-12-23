@@ -12,7 +12,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/rakeshnitb23/opfence/internal/catalog"
+	"github.com/sudheer215s/opfence/internal/catalog"
 )
 
 // Op is one operation a schema defines.
