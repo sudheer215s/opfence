@@ -1,0 +1,45 @@
+name: Bug report
+description: Opfence crashed, blocked something it should not, or behaves differently from its docs
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Stop if this could let an agent do something it should not**, such as a dangerous operation that runs without asking, a leaked key or a way around the proxy. Report it privately, as the [security policy](https://github.com/sudheer215s/opfence/security/policy) says.
+
+        Remove real tokens, keys and account ids from everything you paste.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce it
+      description: The command you ran, or a saved request that `opfence explain` gets wrong.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: version
+    attributes:
+      label: Output of `opfence version`
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Operating system, and the agent with its version
+      placeholder: macOS 26.2, Cursor 2026.10.22
+    validations:
+      required: true
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Before you post
+      options:
+        - label: This is not a security problem, and it contains no real token or key.
+          required: true

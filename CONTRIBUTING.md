@@ -23,6 +23,12 @@ Some providers are generated: Google Cloud, Supabase, GitLab, Terraform's MCP se
 - Decoders must fail closed: when unsure, emit an `unknown` operation, never `read`.
 - Every behaviour change comes with a test.
 
+## Pull requests
+
+- Keep one change per pull request, and fill in the template, including what you could not test.
+- `lint`, `fuzz` and both Ubuntu `test` jobs must pass before a merge. Check the macOS jobs too: they are not required only because GitHub sometimes has no Mac free to run them.
+- Pull requests are squash-merged, so the title becomes the commit on `master`. Say what changes, such as "Refuse temporary binaries in opfence setup".
+
 ## Releasing
 
 1. Push a tag such as `v0.1.0`. The release workflow tests the tag, builds the binaries with GoReleaser and drafts a release with checksums and build provenance; publish the draft.

@@ -1,0 +1,49 @@
+name: Catalog rule
+description: An operation that has no rule, or a rule that is stricter than it needs to be
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **If a rule is too loose** (a dangerous operation classified as safer than it is), that is a vulnerability. Report it privately, as the [security policy](https://github.com/sudheer215s/opfence/security/policy) says.
+  - type: input
+    id: operation
+    attributes:
+      label: Provider and operation
+      placeholder: Railway, the volumeDelete mutation
+    validations:
+      required: true
+  - type: dropdown
+    id: class
+    attributes:
+      label: Which class should it have?
+      options:
+        - read - no change to state
+        - write - creates or changes state, recoverable
+        - delete - removes something that can be restored
+        - irreversible - data or resources gone for good
+        - money - spends, refunds or moves money
+        - credential - creates, reveals or rotates secrets
+        - access - changes who can see or do what
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Primary source
+      description: A link to the provider's API reference, schema or source code that shows what the operation does.
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: Example request
+      description: The raw HTTP request or MCP tool call, with every real token replaced by a placeholder such as `opf_railway_EXAMPLE`.
+      render: text
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Before you post
+      options:
+        - label: The current rule is not too loose, and this contains no real token or key.
+          required: true

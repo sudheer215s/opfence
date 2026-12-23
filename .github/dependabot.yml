@@ -1,0 +1,22 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
+  # The tools are modules of their own that build against the main one, so
+  # their versions move together.
+  - package-ecosystem: gomod
+    directories:
+      - /
+      - /tools/sitegen
+      - /tools/kubeprotogen/check
+    schedule:
+      interval: weekly
+    groups:
+      go:
+        patterns: ["*"]
+        update-types: [minor, patch]
