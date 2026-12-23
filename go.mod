@@ -3,21 +3,21 @@ module github.com/sudheer215s/opfence
 go 1.26.9
 
 require (
-	github.com/aws/aws-sdk-go-v2 v1.47.3
+	github.com/aws/aws-sdk-go-v2 v1.51.1
 	github.com/multigres/multigres v0.1.0
 	github.com/rqlite/sql v0.0.0-20261016220845-5c0832fea6e1
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.3
 	github.com/spf13/cobra v1.10.2
-	github.com/vektah/gqlparser/v2 v2.5.63
-	github.com/zalando/go-keyring v0.2.8
-	go.yaml.in/yaml/v3 v3.0.5
-	golang.org/x/sys v0.49.0
+	github.com/vektah/gqlparser/v2 v2.5.67
+	github.com/zalando/go-keyring v0.2.9
+	go.yaml.in/yaml/v3 v3.0.6
+	golang.org/x/sys v0.51.0
 	rsc.io/qr v0.2.0
 	vitess.io/vitess v0.24.5
 )
 
 require (
-	github.com/aws/smithy-go v1.28.5 // indirect
+	github.com/aws/smithy-go v1.31.2 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/danieljoos/wincred v1.2.3 // indirect
 	github.com/godbus/dbus/v5 v5.2.2 // indirect
