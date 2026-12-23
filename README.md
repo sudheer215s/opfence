@@ -4,6 +4,8 @@
 
 Coding agents run with real cloud credentials. In April 2026 one deleted a startup's production database and its backups with a single API call. Opfence reads each request an agent makes (REST, GraphQL, AWS, MCP tool calls, and the messages on WebSockets it can read), looks the operation up in a tested catalog, and decides whether it runs, needs your approval, or is blocked.
 
+**[Watch the 60-second launch video](docs/opfence-launch.mp4)**
+
 > **Status: early development.** Nothing here is ready to protect real accounts yet. See [docs/BUILD_PLAN.md](docs/BUILD_PLAN.md) for what is built and what is next.
 
 ## What it is
