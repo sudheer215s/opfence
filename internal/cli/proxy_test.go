@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/rakeshnitb23/opfence/internal/audit"
-	"github.com/rakeshnitb23/opfence/internal/ca"
-	"github.com/rakeshnitb23/opfence/internal/catalog"
+	"github.com/sudheer215s/opfence/internal/audit"
+	"github.com/sudheer215s/opfence/internal/ca"
+	"github.com/sudheer215s/opfence/internal/catalog"
 )
 
 func TestLogShowAndVerify(t *testing.T) {

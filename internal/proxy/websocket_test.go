@@ -14,9 +14,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/rakeshnitb23/opfence/internal/decode"
-	"github.com/rakeshnitb23/opfence/internal/secrets"
-	"github.com/rakeshnitb23/opfence/internal/websocket"
+	"github.com/sudheer215s/opfence/internal/decode"
+	"github.com/sudheer215s/opfence/internal/secrets"
+	"github.com/sudheer215s/opfence/internal/websocket"
 )
 
 // wsAPI is a fake API that speaks graphql-transport-ws on upgrades.

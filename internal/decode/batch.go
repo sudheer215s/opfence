@@ -13,7 +13,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/rakeshnitb23/opfence/internal/request"
+	"github.com/sudheer215s/opfence/internal/request"
 )
 
 // decodeBatch reads a Google API batch request (stage 27b): a POST to a

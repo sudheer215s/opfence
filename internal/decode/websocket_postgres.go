@@ -6,7 +6,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/rakeshnitb23/opfence/internal/request"
+	"github.com/sudheer215s/opfence/internal/request"
 )
 
 // WSPostgres is the Postgres frontend/backend protocol carried in binary

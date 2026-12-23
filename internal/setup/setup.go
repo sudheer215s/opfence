@@ -19,8 +19,8 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/rakeshnitb23/opfence/internal/jsonedit"
-	"github.com/rakeshnitb23/opfence/internal/launch"
+	"github.com/sudheer215s/opfence/internal/jsonedit"
+	"github.com/sudheer215s/opfence/internal/launch"
 )
 
 // Agent is one agent opfence setup knows.

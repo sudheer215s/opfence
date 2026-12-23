@@ -7,7 +7,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/rakeshnitb23/opfence/internal/classes"
+	"github.com/sudheer215s/opfence/internal/classes"
 )
 
 func TestClassifySQL(t *testing.T) {

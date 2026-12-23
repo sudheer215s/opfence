@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/rakeshnitb23/opfence/schema/provider.schema.json",
+  "$id": "https://github.com/sudheer215s/opfence/schema/provider.schema.json",
   "title": "Opfence catalog provider file (catalog/<provider>/provider.yaml)",
   "type": "object",
   "additionalProperties": false,

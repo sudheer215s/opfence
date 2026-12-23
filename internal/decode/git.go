@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/rakeshnitb23/opfence/internal/request"
+	"github.com/sudheer215s/opfence/internal/request"
 )
 
 // Git services, in Operation.Service.

@@ -11,10 +11,10 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/rakeshnitb23/opfence/internal/jsonedit"
-	"github.com/rakeshnitb23/opfence/internal/launch"
-	"github.com/rakeshnitb23/opfence/internal/policy"
-	"github.com/rakeshnitb23/opfence/internal/setup"
+	"github.com/sudheer215s/opfence/internal/jsonedit"
+	"github.com/sudheer215s/opfence/internal/launch"
+	"github.com/sudheer215s/opfence/internal/policy"
+	"github.com/sudheer215s/opfence/internal/setup"
 )
 
 func newSetupCmd(g *globalOptions) *cobra.Command {
@@ -36,7 +36,11 @@ config's path, so a project's settings cannot point it at another config.
 After writing, setup runs the hook on a sample call to prove it decides, and
 puts the file back if it does not. --project writes the project's file
 instead (.claude/settings.json, .cursor/hooks.json, .gemini/settings.json),
-with a plain "opfence" command for teammates. --undo removes Opfence's hook.`,
+with a plain "opfence" command for teammates. --undo removes Opfence's hook.
+
+Setup refuses to record an opfence that may disappear or that the agent can
+replace: one run by npx or uvx, in a temporary or cache folder, or inside the
+current project. Install opfence first, or name another with --hook-command.`,
 		Args:      cobra.ExactArgs(1),
 		ValidArgs: []string{"claude-code", "cursor", "gemini"},
 		RunE: func(cmd *cobra.Command, args []string) error {
@@ -62,6 +66,11 @@ with a plain "opfence" command for teammates. --undo removes Opfence's hook.`,
 				change, err = a.Remove(file)
 			} else {
 				if command == "" {
+					if !project {
+						if err := checkStable(stableExecutable(), home); err != nil {
+							return err
+						}
+					}
 					command, err = setupHookCommand(g, a.ID, project)
 					if err != nil {
 						return err
@@ -168,6 +177,36 @@ func stableExecutable() string {
 		}
 	}
 	return exe
+}
+
+// checkStable refuses an opfence binary the agent's settings should not name.
+func checkStable(exe, home string) error {
+	cwd, err := os.Getwd()
+	if err != nil {
+		return err
+	}
+	if why := setup.Unstable(exe, cwd, home, temporaryDirs(home)); why != "" {
+		return fmt.Errorf("the agent's settings would run %s, but %s; install opfence outside it (with Homebrew or go install) and run that one, or pass --hook-command", exe, why)
+	}
+	return nil
+}
+
+// temporaryDirs are the folders whose contents may be deleted at any time.
+func temporaryDirs(home string) []string {
+	dirs := []string{os.TempDir()}
+	if runtime.GOOS == "windows" {
+		// The user cache folder there, %LocalAppData%, also holds installed
+		// programs.
+		return dirs
+	}
+	dirs = append(dirs, "/tmp", "/var/tmp")
+	if home != "" {
+		dirs = append(dirs, filepath.Join(home, ".cache"))
+	}
+	if c, err := os.UserCacheDir(); err == nil {
+		dirs = append(dirs, c)
+	}
+	return dirs
 }
 
 // setupByHand explains what to add to (or remove from) a settings file

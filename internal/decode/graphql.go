@@ -8,7 +8,7 @@ import (
 	"github.com/vektah/gqlparser/v2/ast"
 	"github.com/vektah/gqlparser/v2/parser"
 
-	"github.com/rakeshnitb23/opfence/internal/request"
+	"github.com/sudheer215s/opfence/internal/request"
 )
 
 // graphqlRequest is one GraphQL request: a body object, one element of a

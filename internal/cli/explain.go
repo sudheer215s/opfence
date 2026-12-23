@@ -9,12 +9,12 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/rakeshnitb23/opfence/internal/catalog"
-	"github.com/rakeshnitb23/opfence/internal/classes"
-	"github.com/rakeshnitb23/opfence/internal/engine"
-	"github.com/rakeshnitb23/opfence/internal/fixture"
-	"github.com/rakeshnitb23/opfence/internal/policy"
-	"github.com/rakeshnitb23/opfence/internal/request"
+	"github.com/sudheer215s/opfence/internal/catalog"
+	"github.com/sudheer215s/opfence/internal/classes"
+	"github.com/sudheer215s/opfence/internal/engine"
+	"github.com/sudheer215s/opfence/internal/fixture"
+	"github.com/sudheer215s/opfence/internal/policy"
+	"github.com/sudheer215s/opfence/internal/request"
 )
 
 // loadPolicy reads the user config and the repository policy named by the

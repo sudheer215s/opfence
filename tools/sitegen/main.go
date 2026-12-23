@@ -28,12 +28,12 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/rakeshnitb23/opfence/internal/catalog"
-	"github.com/rakeshnitb23/opfence/internal/classes"
-	"github.com/rakeshnitb23/opfence/internal/engine"
-	"github.com/rakeshnitb23/opfence/internal/fixture"
-	"github.com/rakeshnitb23/opfence/internal/policy"
-	"github.com/rakeshnitb23/opfence/internal/request"
+	"github.com/sudheer215s/opfence/internal/catalog"
+	"github.com/sudheer215s/opfence/internal/classes"
+	"github.com/sudheer215s/opfence/internal/engine"
+	"github.com/sudheer215s/opfence/internal/fixture"
+	"github.com/sudheer215s/opfence/internal/policy"
+	"github.com/sudheer215s/opfence/internal/request"
 )
 
 //go:embed assets
@@ -42,7 +42,7 @@ var assets embed.FS
 //go:embed templates/*.html
 var templateFS embed.FS
 
-const repoURL = "https://github.com/rakeshnitb23/opfence"
+const repoURL = "https://github.com/sudheer215s/opfence"
 
 // page is one Markdown file rendered as a page of the site.
 type page struct {

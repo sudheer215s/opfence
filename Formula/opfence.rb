@@ -19,8 +19,8 @@ class Opfence < Formula
     ENV["CGO_ENABLED"] = "0"
     commit = build.head? ? Utils.git_short_head(length: 12) : ""
     ldflags = %W[
-      -X github.com/rakeshnitb23/opfence/internal/version.Version=#{version}
-      -X github.com/rakeshnitb23/opfence/internal/version.Commit=#{commit}
+      -X github.com/sudheer215s/opfence/internal/version.Version=#{version}
+      -X github.com/sudheer215s/opfence/internal/version.Commit=#{commit}
     ]
     system "go", "build", *std_go_args(ldflags:), "./cmd/opfence"
     generate_completions_from_executable(bin/"opfence", "completion")

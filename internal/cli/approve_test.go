@@ -8,11 +8,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/rakeshnitb23/opfence/internal/approve"
-	"github.com/rakeshnitb23/opfence/internal/catalog"
-	"github.com/rakeshnitb23/opfence/internal/classes"
-	"github.com/rakeshnitb23/opfence/internal/engine"
-	"github.com/rakeshnitb23/opfence/internal/proxy"
+	"github.com/sudheer215s/opfence/internal/approve"
+	"github.com/sudheer215s/opfence/internal/catalog"
+	"github.com/sudheer215s/opfence/internal/classes"
+	"github.com/sudheer215s/opfence/internal/engine"
+	"github.com/sudheer215s/opfence/internal/proxy"
 )
 
 func startBroker(t *testing.T) (*approve.Broker, string) {

@@ -179,3 +179,23 @@ func TestInSrtSession(t *testing.T) {
 		}
 	}
 }
+
+// The test binary is in a temporary folder, as one run by go run is.
+func TestSetupRefusesTemporaryBinary(t *testing.T) {
+	home := t.TempDir()
+	t.Setenv("HOME", home)
+	t.Setenv("PATH", t.TempDir())
+	for _, args := range [][]string{{"setup", "cursor"}, {"setup", "cursor", "--dry-run"}} {
+		code, _, errb := run(t, args...)
+		if code == exitOK || !strings.Contains(errb, "deleted at any time") || !strings.Contains(errb, "--hook-command") {
+			t.Fatalf("%v: %d %q", args, code, errb)
+		}
+	}
+	if _, err := os.Stat(filepath.Join(home, ".cursor")); !os.IsNotExist(err) {
+		t.Fatalf("settings were written: %v", err)
+	}
+	// Undoing names no binary, so it still works.
+	if code, _, errb := run(t, "setup", "cursor", "--undo"); code != exitOK {
+		t.Fatalf("undo: %d %q", code, errb)
+	}
+}

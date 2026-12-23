@@ -14,10 +14,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/rakeshnitb23/opfence/internal/audit"
-	"github.com/rakeshnitb23/opfence/internal/engine"
-	"github.com/rakeshnitb23/opfence/internal/inject"
-	"github.com/rakeshnitb23/opfence/internal/request"
+	"github.com/sudheer215s/opfence/internal/audit"
+	"github.com/sudheer215s/opfence/internal/engine"
+	"github.com/sudheer215s/opfence/internal/inject"
+	"github.com/sudheer215s/opfence/internal/request"
 )
 
 // KubeEndpoint is a Kubernetes API server of the user's kubeconfig (stage

@@ -9,7 +9,7 @@ import (
 	"slices"
 	"strconv"
 
-	"github.com/rakeshnitb23/opfence/internal/catalog"
+	"github.com/sudheer215s/opfence/internal/catalog"
 )
 
 // Apply moves the findings that are not skipped into the vault and writes

@@ -5,8 +5,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/rakeshnitb23/opfence/internal/catalog"
-	"github.com/rakeshnitb23/opfence/internal/secrets"
+	"github.com/sudheer215s/opfence/internal/catalog"
+	"github.com/sudheer215s/opfence/internal/secrets"
 )
 
 // EnvChange reports what happened to one environment variable.

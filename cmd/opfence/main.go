@@ -6,7 +6,7 @@ package main
 import (
 	"os"
 
-	"github.com/rakeshnitb23/opfence/internal/cli"
+	"github.com/sudheer215s/opfence/internal/cli"
 )
 
 func main() {

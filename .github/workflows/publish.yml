@@ -1,0 +1,105 @@
+# Publishes a release to PyPI and npm. Not run yet: it needs the "pypi" and
+# "npm" environments (with a required reviewer) and a trusted publisher on each
+# registry, both configured with this file's name.
+#
+# It runs when a human publishes the draft release that release.yml makes, so
+# nothing reaches a registry until the release has been looked at. It packages
+# the release's own binaries (tools/packaging) instead of compiling new ones.
+#
+# Actions are pinned to commits, because this workflow can publish a security
+# tool to every user.
+name: publish
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      attestations: read
+    env:
+      TAG: ${{ github.event.release.tag_name }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ github.event.release.tag_name }}
+      - name: download the release's archives and verify them
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download "$TAG" --dir assets
+          (cd assets && sha256sum --check --strict checksums.txt)
+          for f in assets/*.tar.gz assets/*.zip; do
+            gh attestation verify "$f" --repo "$GITHUB_REPOSITORY"
+          done
+      - name: build wheels and npm packages
+        run: |
+          python3 -I tools/packaging/build_packages.py \
+            --assets assets --tag "$TAG" --out out \
+            --readme README.md --license LICENSE --repo "$GITHUB_REPOSITORY"
+      - name: pack the npm folders
+        # An uploaded artifact loses its files' permissions, and npm would
+        # then install a binary nobody can run. A tar file keeps them.
+        run: tar -cf npm.tar -C out npm
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: wheels
+          path: out/wheels
+          if-no-files-found: error
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: npm
+          path: npm.tar
+          if-no-files-found: error
+
+  pypi:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write # trusted publishing
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: wheels
+          path: wheels
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
+        with:
+          packages-dir: wheels
+
+  npm:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: npm
+    permissions:
+      id-token: write # trusted publishing; provenance is generated automatically
+    env:
+      PRERELEASE: ${{ github.event.release.prerelease }}
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: npm
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "24"
+          registry-url: https://registry.npmjs.org
+      - name: trusted publishing needs npm 11.5.1 or newer
+        run: npm install -g npm@11.21.3
+      - name: unpack, and check that every binary can run
+        run: |
+          tar -xf npm.tar
+          for f in npm/*/bin/*; do test -x "$f"; done
+      - name: publish the platform packages, then the main one
+        run: |
+          # A prerelease must not become what `npm install opfence` gets.
+          tag=latest
+          [ "$PRERELEASE" = "true" ] && tag=next
+          for dir in npm/darwin-* npm/linux-* npm/windows-* npm/opfence; do
+            (cd "$dir" && npm publish --access public --tag "$tag")
+          done

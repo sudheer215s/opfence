@@ -9,13 +9,13 @@ import (
 	"testing"
 	"testing/fstest"
 
-	catalogdata "github.com/rakeshnitb23/opfence/catalog"
-	"github.com/rakeshnitb23/opfence/internal/catalog"
-	"github.com/rakeshnitb23/opfence/internal/decode"
-	"github.com/rakeshnitb23/opfence/internal/engine"
-	"github.com/rakeshnitb23/opfence/internal/fixture"
-	"github.com/rakeshnitb23/opfence/internal/policy"
-	"github.com/rakeshnitb23/opfence/internal/request"
+	catalogdata "github.com/sudheer215s/opfence/catalog"
+	"github.com/sudheer215s/opfence/internal/catalog"
+	"github.com/sudheer215s/opfence/internal/decode"
+	"github.com/sudheer215s/opfence/internal/engine"
+	"github.com/sudheer215s/opfence/internal/fixture"
+	"github.com/sudheer215s/opfence/internal/policy"
+	"github.com/sudheer215s/opfence/internal/request"
 )
 
 // Every MCP tool call in the catalog's fixtures gets exactly the same hook

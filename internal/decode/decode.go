@@ -10,7 +10,7 @@ package decode
 
 import (
 	"encoding/base64"
-	"github.com/rakeshnitb23/opfence/internal/request"
+	"github.com/sudheer215s/opfence/internal/request"
 	"net/url"
 	"slices"
 	"strings"

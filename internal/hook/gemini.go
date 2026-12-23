@@ -9,8 +9,8 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/rakeshnitb23/opfence/internal/catalog"
-	"github.com/rakeshnitb23/opfence/internal/classes"
+	"github.com/sudheer215s/opfence/internal/catalog"
+	"github.com/sudheer215s/opfence/internal/classes"
 )
 
 // GeminiInput is the part of Gemini CLI's BeforeTool hook input Opfence

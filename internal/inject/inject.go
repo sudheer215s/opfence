@@ -13,8 +13,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/rakeshnitb23/opfence/internal/catalog"
-	"github.com/rakeshnitb23/opfence/internal/secrets"
+	"github.com/sudheer215s/opfence/internal/catalog"
+	"github.com/sudheer215s/opfence/internal/secrets"
 )
 
 // Result says what Request did.

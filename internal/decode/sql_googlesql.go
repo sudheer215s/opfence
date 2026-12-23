@@ -5,7 +5,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/rakeshnitb23/opfence/internal/classes"
+	"github.com/sudheer215s/opfence/internal/classes"
 )
 
 // GoogleSQL is BigQuery's and Spanner's SQL (stage 27c). No pure Go parser

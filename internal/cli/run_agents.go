@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/rakeshnitb23/opfence/internal/launch"
+	"github.com/sudheer215s/opfence/internal/launch"
 )
 
 // codexProxyVars are the proxy variables the sandbox runtime may set, which

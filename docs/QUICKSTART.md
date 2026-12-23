@@ -11,10 +11,10 @@ brew tap sudheer215s/opfence https://github.com/sudheer215s/opfence
 brew install --HEAD opfence
 ```
 
-Or download a release for macOS, Linux or Windows from the [releases page](https://github.com/rakeshnitb23/opfence/releases), or build it with Go 1.26.9 or newer:
+Or download a release for macOS, Linux or Windows from the [releases page](https://github.com/sudheer215s/opfence/releases), or build it with Go 1.26.9 or newer:
 
 ```sh
-go install github.com/rakeshnitb23/opfence/cmd/opfence@latest
+go install github.com/sudheer215s/opfence/cmd/opfence@latest
 opfence version
 ```
 

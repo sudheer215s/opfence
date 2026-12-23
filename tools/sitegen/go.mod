@@ -1,8 +1,8 @@
-module github.com/rakeshnitb23/opfence/tools/sitegen
+module github.com/sudheer215s/opfence/tools/sitegen
 
 go 1.26.9
 
-require github.com/rakeshnitb23/opfence v0.0.0
+require github.com/sudheer215s/opfence v0.0.0
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.47.3 // indirect
@@ -29,4 +29,4 @@ require (
 	vitess.io/vitess v0.24.5 // indirect
 )
 
-replace github.com/rakeshnitb23/opfence => ../..
+replace github.com/sudheer215s/opfence => ../..

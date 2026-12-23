@@ -16,7 +16,7 @@ import (
 
 	"go.yaml.in/yaml/v3"
 
-	"github.com/rakeshnitb23/opfence/internal/ca"
+	"github.com/sudheer215s/opfence/internal/ca"
 )
 
 // KubeSession is what KubeConfig prepared for one session (stage 31c):

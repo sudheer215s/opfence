@@ -5,8 +5,8 @@ import (
 	"testing"
 	"testing/fstest"
 
-	catalogdata "github.com/rakeshnitb23/opfence/catalog"
-	"github.com/rakeshnitb23/opfence/internal/catalog"
+	catalogdata "github.com/sudheer215s/opfence/catalog"
+	"github.com/sudheer215s/opfence/internal/catalog"
 )
 
 func load(t *testing.T, rules string, fixtures map[string]string) *catalog.Catalog {

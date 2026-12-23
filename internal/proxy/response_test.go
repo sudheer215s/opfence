@@ -12,7 +12,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/rakeshnitb23/opfence/internal/catalog"
+	"github.com/sudheer215s/opfence/internal/catalog"
 )
 
 // Reads whose responses carry secrets are allowed once the proxy removes

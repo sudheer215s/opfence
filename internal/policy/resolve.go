@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/rakeshnitb23/opfence/internal/classes"
+	"github.com/sudheer215s/opfence/internal/classes"
 )
 
 // Effective is the merged result of the user's config and the repository's

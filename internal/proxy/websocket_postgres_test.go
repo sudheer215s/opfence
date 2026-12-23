@@ -9,9 +9,9 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/rakeshnitb23/opfence/internal/decode"
-	"github.com/rakeshnitb23/opfence/internal/secrets"
-	"github.com/rakeshnitb23/opfence/internal/websocket"
+	"github.com/sudheer215s/opfence/internal/decode"
+	"github.com/sudheer215s/opfence/internal/secrets"
+	"github.com/sudheer215s/opfence/internal/websocket"
 )
 
 const neonEndpoint = "ep-cool-darkness-123456.us-east-2.aws.neon.tech"

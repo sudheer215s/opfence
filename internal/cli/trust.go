@@ -9,9 +9,9 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/rakeshnitb23/opfence/internal/audit"
-	"github.com/rakeshnitb23/opfence/internal/launch"
-	"github.com/rakeshnitb23/opfence/internal/trust"
+	"github.com/sudheer215s/opfence/internal/audit"
+	"github.com/sudheer215s/opfence/internal/launch"
+	"github.com/sudheer215s/opfence/internal/trust"
 )
 
 // trustRunner runs the system commands opfence trust needs; tests replace it.

@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/rakeshnitb23/opfence/internal/classes"
+	"github.com/sudheer215s/opfence/internal/classes"
 )
 
 func mustParse(t *testing.T, name, s string) *File {

@@ -12,7 +12,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/rakeshnitb23/opfence/internal/secrets"
+	"github.com/sudheer215s/opfence/internal/secrets"
 )
 
 // GoogleSession is what GoogleCredentials prepared for one session.

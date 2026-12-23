@@ -11,7 +11,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/rakeshnitb23/opfence/internal/request"
+	"github.com/sudheer215s/opfence/internal/request"
 )
 
 // methodOverrideHeaders are honoured by some servers to tunnel one method

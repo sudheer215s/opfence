@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/rakeshnitb23/opfence/internal/classes"
+	"github.com/sudheer215s/opfence/internal/classes"
 )
 
 // TestPhoneLive runs the phone channel against a real ntfy server, playing

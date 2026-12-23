@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/rakeshnitb23/opfence/schema/rules.schema.json",
+  "$id": "https://github.com/sudheer215s/opfence/schema/rules.schema.json",
   "title": "Opfence catalog rule file (catalog/<provider>/<name>.yaml)",
   "type": "object",
   "additionalProperties": false,

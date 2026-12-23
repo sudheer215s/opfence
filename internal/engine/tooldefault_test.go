@@ -3,9 +3,9 @@ package engine
 import (
 	"testing"
 
-	"github.com/rakeshnitb23/opfence/internal/catalog"
-	"github.com/rakeshnitb23/opfence/internal/classes"
-	"github.com/rakeshnitb23/opfence/internal/policy"
+	"github.com/sudheer215s/opfence/internal/catalog"
+	"github.com/sudheer215s/opfence/internal/classes"
+	"github.com/sudheer215s/opfence/internal/policy"
 )
 
 func lambdaTool(t *testing.T, user, repo *policy.File, tool string, args map[string]any) Evaluation {

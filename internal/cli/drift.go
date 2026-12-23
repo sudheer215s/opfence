@@ -5,7 +5,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/rakeshnitb23/opfence/internal/drift"
+	"github.com/sudheer215s/opfence/internal/drift"
 )
 
 func newCatalogCheckSourcesCmd(g *globalOptions) *cobra.Command {

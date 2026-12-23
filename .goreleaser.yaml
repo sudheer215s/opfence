@@ -17,8 +17,8 @@ builds:
       - -trimpath
     ldflags:
       - -s -w
-      - -X github.com/rakeshnitb23/opfence/internal/version.Version={{ .Version }}
-      - -X github.com/rakeshnitb23/opfence/internal/version.Commit={{ .ShortCommit }}
+      - -X github.com/sudheer215s/opfence/internal/version.Version={{ .Version }}
+      - -X github.com/sudheer215s/opfence/internal/version.Commit={{ .ShortCommit }}
     goos: [darwin, linux, windows]
     goarch: [amd64, arm64]
     ignore:

@@ -11,3 +11,4 @@ testdata/fuzz/**/corpus-local/
 
 .git-organise/
 .claude/
+__pycache__/

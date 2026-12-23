@@ -14,8 +14,8 @@ import (
 	"github.com/aws/aws-sdk-go-v2/aws"
 	v4 "github.com/aws/aws-sdk-go-v2/aws/signer/v4"
 
-	"github.com/rakeshnitb23/opfence/internal/inject/sigv4test"
-	"github.com/rakeshnitb23/opfence/internal/secrets"
+	"github.com/sudheer215s/opfence/internal/inject/sigv4test"
+	"github.com/sudheer215s/opfence/internal/secrets"
 )
 
 // The stage 10 exit criterion for AWS: a client holding only placeholders

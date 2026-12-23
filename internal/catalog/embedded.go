@@ -3,7 +3,7 @@ package catalog
 import (
 	"sync"
 
-	catalogdata "github.com/rakeshnitb23/opfence/catalog"
+	catalogdata "github.com/sudheer215s/opfence/catalog"
 )
 
 var embedded = sync.OnceValues(func() (*Catalog, error) { return Load(catalogdata.FS) })
