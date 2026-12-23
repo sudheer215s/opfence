@@ -87,6 +87,7 @@ class Packages(unittest.TestCase):
             self.assertEqual((pkg["os"], pkg["cpu"]), ([t["os"]], [t["cpu"]]))
             exe = folder / "bin" / ("opfence.exe" if t["goos"] == "windows" else "opfence")
             self.assertEqual(exe.read_bytes(), content(t))
+            self.assertTrue(exe.stat().st_mode & 0o100, "npm keeps the mode it is given")
             platforms[pkg["name"]] = pkg["version"]
         self.assertEqual(main["optionalDependencies"], platforms)
         self.assertEqual(set(platforms.values()) | {main["version"]}, {"0.1.0-rc.1"})
